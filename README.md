@@ -2,7 +2,7 @@
 
 简体中文 | [English](README.en.md)
 
-面向 AI 编码助手（Cursor / Claude Code 等支持 Agent Skills 的工具）的 **webman 框架专用技能**。
+面向AI编码助手的 **webman 框架专用技能**。
 
 ## 覆盖内容
 

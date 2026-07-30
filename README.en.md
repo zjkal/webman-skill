@@ -2,8 +2,7 @@
 
 [简体中文](README.md) | English
 
-An Agent Skill for AI coding assistants (Cursor, Claude Code, and other tools
-that support Agent Skills) focused on the **webman** framework.
+An Agent Skill for AI coding assistants focused on the **webman** framework.
 
 ## Coverage
 
